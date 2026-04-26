@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Marketing Agency in Lahore, Advertising, Creative Design Ad, Pakistan | NavicoAds</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root {
+    --primary: #e8171f;
+    --primary-dark: #c0121a;
+    --secondary: #222222;
+    --accent: #f5a623;
+    --light-bg: #f9f9f9;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Open Sans', sans-serif; color: #333; overflow-x: hidden; }
+  h1,h2,h3,h4,h5,h6 { font-family: 'Montserrat', sans-serif; }
+
+  /* NAVBAR */
+  .navbar { background: #fff; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+  .nav-link { font-family: 'Montserrat', sans-serif; font-weight: 600; font-size: 13px; color: #333; text-transform: uppercase; letter-spacing: 0.5px; transition: color 0.3s; padding: 8px 14px; cursor: pointer; }
+  .nav-link:hover { color: var(--primary); }
+  .dropdown { position: relative; }
+  .dropdown-menu { display: none; position: absolute; top: 100%; left: 0; background: #fff; box-shadow: 0 8px 30px rgba(0,0,0,0.15); min-width: 220px; z-index: 999; border-top: 3px solid var(--primary); }
+  .dropdown:hover .dropdown-menu { display: block; }
+  .dropdown-menu a { display: block; padding: 10px 20px; font-size: 13px; color: #444; font-family: 'Open Sans', sans-serif; transition: all 0.2s; border-bottom: 1px solid #f0f0f0; }
+  .dropdown-menu a:hover { color: var(--primary); background: #fff5f5; padding-left: 25px; }
+
+  /* HERO */
+  .hero { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); min-height: 90vh; position: relative; overflow: hidden; display: flex; align-items: center; }
+  .hero::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
+  .hero-stars { position: absolute; top: 20px; right: 10%; display: flex; gap: 4px; }
+  .hero-stars i { color: var(--accent); font-size: 14px; }
+  .hero-badge { background: var(--primary); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 6px 16px; display: inline-block; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(28px, 4vw, 52px); font-weight: 900; color: #fff; line-height: 1.15; margin-bottom: 24px; }
+  .hero h1 span { color: var(--primary); }
+  .hero p { color: rgba(255,255,255,0.75); font-size: 16px; line-height: 1.8; margin-bottom: 36px; max-width: 540px; }
+  .btn-primary { background: var(--primary); color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; padding: 14px 34px; border: none; cursor: pointer; transition: all 0.3s; display: inline-block; text-decoration: none; }
+  .btn-primary:hover { background: var(--primary-dark); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(232,23,31,0.4); }
+  .btn-outline { background: transparent; color: #fff; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 1px; text-transform: uppercase; padding: 13px 34px; border: 2px solid #fff; cursor: pointer; transition: all 0.3s; display: inline-block; text-decoration: none; margin-left: 16px; }
+  .btn-outline:hover { background: #fff; color: #333; }
+
+  /* FLOATING SHAPES */
+  .shape-circle { position: absolute; border-radius: 50%; opacity: 0.07; }
+  .hero-person { position: absolute; bottom: 0; right: 8%; height: 85%; opacity: 0.15; }
+
+  /* STATS BAR */
+  .stats-bar { background: var(--primary); padding: 20px 0; }
+  .stat-item { text-align: center; }
+  .stat-num { font-family: 'Montserrat', sans-serif; font-weight: 900; font-size: 32px; color: #fff; }
+  .stat-label { color: rgba(255,255,255,0.8); font-size: 12px; text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+  /* SECTION STYLES */
+  .section-label { font-size: 12px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; }
+  .section-title { font-size: clamp(24px, 3vw, 38px); font-weight: 800; color: #1a1a1a; line-height: 1.2; }
+  .section-title span { color: var(--primary); }
+  .underline-red { display: inline-block; width: 60px; height: 4px; background: var(--primary); margin: 16px 0 24px; }
+
+  /* SERVICE CARDS */
+  .service-card { background: #fff; border: 1px solid #eee; padding: 36px 28px; transition: all 0.35s; position: relative; overflow: hidden; }
+  .service-card::before { content: ''; position: absolute; bottom: 0; left: 0; width: 0; height: 4px; background: var(--primary); transition: width 0.35s; }
+  .service-card:hover::before { width: 100%; }
+  .service-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,0.1); }
+  .service-icon { width: 64px; height: 64px; background: #fff5f5; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; transition: all 0.35s; }
+  .service-card:hover .service-icon { background: var(--primary); }
+  .service-card:hover .service-icon i { color: #fff !important; }
+
+  /* WHY CHOOSE */
+  .why-card { display: flex; align-items: flex-start; gap: 16px; padding: 20px; transition: all 0.3s; }
+  .why-card:hover { background: #fff5f5; }
+  .why-icon { width: 48px; height: 48px; background: var(--primary); color: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-size: 18px; }
+
+  /* PROCESS STEPS */
+  .process-step { text-align: center; position: relative; }
+  .process-num { width: 80px; height: 80px; background: var(--primary); color: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-size: 28px; font-weight: 900; margin: 0 auto 24px; box-shadow: 0 10px 30px rgba(232,23,31,0.35); }
+  .process-connector { position: absolute; top: 40px; left: calc(50% + 40px); width: calc(100% - 80px); height: 2px; background: linear-gradient(90deg, var(--primary), #eee); }
+
+  /* PORTFOLIO TABS */
+  .tab-btn { padding: 12px 24px; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; border: 2px solid #ddd; background: #fff; cursor: pointer; color: #666; transition: all 0.3s; }
+  .tab-btn.active, .tab-btn:hover { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+  /* NEWSPAPER */
+  .newspaper-card { background: #fff; border-left: 5px solid var(--primary); padding: 28px 24px; box-shadow: 0 4px 20px rgba(0,0,0,0.07); transition: all 0.3s; }
+  .newspaper-card:hover { transform: translateX(6px); box-shadow: 0 10px 40px rgba(0,0,0,0.12); }
+
+  /* CONTACT FORM */
+  .form-input { width: 100%; padding: 14px 18px; border: 2px solid #eee; background: #fafafa; font-family: 'Open Sans', sans-serif; font-size: 14px; color: #333; outline: none; transition: border 0.3s; }
+  .form-input:focus { border-color: var(--primary); background: #fff; }
+
+  /* FOOTER */
+  .footer { background: #111; color: #aaa; }
+  .footer-title { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 14px; color: #fff; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 2px solid var(--primary); }
+  .footer-link { color: #888; font-size: 13px; display: block; margin-bottom: 8px; text-decoration: none; transition: all 0.3s; }
+  .footer-link:hover { color: var(--primary); padding-left: 8px; }
+
+  /* TICKER */
+  .ticker-wrap { background: #1a1a1a; overflow: hidden; white-space: nowrap; padding: 12px 0; }
+  .ticker-content { display: inline-block; animation: ticker 30s linear infinite; }
+  @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .ticker-item { display: inline-block; margin: 0 40px; color: #aaa; font-size: 13px; letter-spacing: 1px; }
+  .ticker-item span { color: var(--primary); font-weight: 700; }
+
+  /* ANIMATIONS */
+  @keyframes fadeInUp { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
+  @keyframes fadeInLeft { from { opacity: 0; transform: translateX(-30px); } to { opacity: 1; transform: translateX(0); } }
+  @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+  @keyframes pulse-ring { 0% { box-shadow: 0 0 0 0 rgba(232,23,31,0.4); } 70% { box-shadow: 0 0 0 20px rgba(232,23,31,0); } 100% { box-shadow: 0 0 0 0 rgba(232,23,31,0); } }
+  .animate-fadeup { animation: fadeInUp 0.7s ease both; }
+  .animate-float { animation: float 4s ease-in-out infinite; }
+  .delay-1 { animation-delay: 0.1s; }
+  .delay-2 { animation-delay: 0.25s; }
+  .delay-3 { animation-delay: 0.4s; }
+  .delay-4 { animation-delay: 0.55s; }
+
+  /* MOBILE MENU */
+  .mobile-menu { display: none; }
+  @media (max-width: 1024px) {
+    .desktop-nav { display: none; }
+    .mobile-menu-btn { display: block; }
+    .hero-person { display: none; }
+  }
+
+  /* SCROLLBAR */
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #f1f1f1; }
+  ::-webkit-scrollbar-thumb { background: var(--primary); }
+
+  /* TESTIMONIAL CARD */
+  .testimonial-card { background: #fff; padding: 32px; box-shadow: 0 4px 30px rgba(0,0,0,0.08); position: relative; border-bottom: 4px solid var(--primary); }
+  .testimonial-card::before { content: '"'; font-family: 'Montserrat', sans-serif; font-size: 80px; color: var(--primary); opacity: 0.15; position: absolute; top: 10px; right: 20px; line-height: 1; }
+
+  /* CTA SECTION */
+  .cta-section { background: linear-gradient(135deg, var(--primary) 0%, #8b0000 100%); }
+
+  /* MARQUEE CLIENTS */
+  .clients-track { display: flex; gap: 40px; animation: marquee 20s linear infinite; }
+  .clients-track:hover { animation-play-state: paused; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  .client-logo { width: 120px; height: 60px; background: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 11px; color: #333; text-align: center; flex-shrink: 0; padding: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="bg-gray-900 text-white py-2 px-4">
+  <div class="max-w-7xl mx-auto flex justify-between items-center text-xs">
+    <div class="flex gap-6">
+      <span><i class="fas fa-phone mr-2 text-red-500"></i>+92 300 8488 463</span>
+      <span class="hidden sm:inline"><i class="fas fa-envelope mr-2 text-red-500"></i>info@navicoads.com</span>
+    </div>
+    <div class="flex gap-4">
+      <a href="#" class="hover:text-red-400 transition"><i class="fab fa-facebook-f"></i></a>
+      <a href="#" class="hover:text-red-400 transition"><i class="fab fa-instagram"></i></a>
+      <a href="#" class="hover:text-red-400 transition"><i class="fab fa-youtube"></i></a>
+      <a href="#" class="hover:text-red-400 transition"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="max-w-7xl mx-auto px-4 flex items-center justify-between h-16">
+    <!-- Logo -->
+    <a href="#" class="flex items-center gap-3">
+      <div class="flex items-center">
+        <div class="bg-red-600 text-white font-black text-xl px-3 py-1 font-['Montserrat']">NAVICO</div>
+        <div class="bg-gray-900 text-white font-black text-xl px-3 py-1 font-['Montserrat']">ADS</div>
+      </div>
+    </a>
+
+    <!-- Desktop Nav -->
+    <div class="desktop-nav flex items-center gap-1">
+      <div class="dropdown">
+        <span class="nav-link flex items-center gap-1">Home <i class="fas fa-chevron-down text-xs"></i></span>
+        <div class="dropdown-menu">
+          <a href="#">Our Journey</a>
+          <a href="#">Our Team</a>
+          <a href="#">Our Goal</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <span class="nav-link flex items-center gap-1">Global Market <i class="fas fa-chevron-down text-xs"></i></span>
+        <div class="dropdown-menu">
+          <a href="#">Digital Marketing UK</a>
+          <a href="#">Digital Marketing UAE</a>
+          <a href="#">Digital Marketing US</a>
+          <a href="#">SEO Services UAE</a>
+          <a href="#">SEO Services UK</a>
+          <a href="#">SEO Services USA</a>
+          <a href="#">PPC Agency UAE</a>
+          <a href="#">Web Development USA</a>
+          <a href="#">Content Writing USA</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <span class="nav-link flex items-center gap-1">Offline Solutions <i class="fas fa-chevron-down text-xs"></i></span>
+        <div class="dropdown-menu">
+          <a href="#">Newspaper Ads</a>
+          <a href="#">Dawn Classified</a>
+          <a href="#">Jang Classified</a>
+          <a href="#">Logo Design</a>
+          <a href="#">Business Cards</a>
+          <a href="#">Brochures</a>
+          <a href="#">Flex Boards</a>
+          <a href="#">3D Acrylic Signs</a>
+          <a href="#">Corporate Umbrellas</a>
+          <a href="#">T-Shirts</a>
+          <a href="#">Mugs</a>
+        </div>
+      </div>
+      <div class="dropdown">
+        <span class="nav-link flex items-center gap-1">Online Solutions <i class="fas fa-chevron-down text-xs"></i></span>
+        <div class="dropdown-menu">
+          <a href="#">Website Development</a>
+          <a href="#">Graphic Designing</a>
+          <a href="#">SEO Services</a>
+          <a href="#">Google Ads</a>
+          <a href="#">Social Media Management</a>
+          <a href="#">Facebook Ads</a>
+          <a href="#">YouTube Marketing</a>
+          <a href="#">Video Production</a>
+          <a href="#">GMB</a>
+        </div>
+      </div>
+      <a href="#" class="nav-link">Blog</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+
+    <div class="flex items-center gap-3">
+      <a href="tel:+923008488463" class="btn-primary text-sm hidden lg:inline-block">Get Free Audit</a>
+      <button class="mobile-menu-btn text-gray-700 text-2xl lg:hidden" onclick="document.getElementById('mobileMenu').classList.toggle('hidden')">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden bg-white border-t px-4 py-4">
+    <div class="space-y-3">
+      <a href="#" class="block font-semibold text-sm text-gray-700 uppercase tracking-wide">Home</a>
+      <a href="#" class="block font-semibold text-sm text-gray-700 uppercase tracking-wide">Global Market</a>
+      <a href="#" class="block font-semibold text-sm text-gray-700 uppercase tracking-wide">Offline Solutions</a>
+      <a href="#" class="block font-semibold text-sm text-gray-700 uppercase tracking-wide">Online Solutions</a>
+      <a href="#" class="block font-semibold text-sm text-gray-700 uppercase tracking-wide">Blog</a>
+      <a href="#contact" class="block font-semibold text-sm text-gray-700 uppercase tracking-wide">Contact</a>
+      <a href="tel:+923008488463" class="btn-primary inline-block mt-2">+92 300 8488 463</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <!-- Decorative shapes -->
+  <div class="shape-circle" style="width:500px;height:500px;background:#e8171f;top:-200px;right:-100px;"></div>
+  <div class="shape-circle" style="width:300px;height:300px;background:#f5a623;bottom:-100px;right:30%;opacity:0.04;"></div>
+
+  <div class="max-w-7xl mx-auto px-6 py-20 w-full relative z-10">
+    <div class="max-w-2xl">
+      <div class="hero-stars mb-4">
+        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+        <span class="text-white text-xs ml-2 font-semibold">5.0 Rating</span>
+      </div>
+      <div class="hero-badge animate-fadeup">Pakistan's Premier Ad Agency</div>
+      <h1 class="animate-fadeup delay-1">
+        Make your Brand<br>
+        A Success with<br>
+        <span>Creative Digital</span><br>
+        Marketing Agency!
+      </h1>
+      <p class="animate-fadeup delay-2">
+        NavicoAds is a full-service advertising agency based in Lahore, Pakistan — serving clients worldwide with creative digital marketing, newspaper ads, graphic design, SEO, and printing solutions.
+      </p>
+      <div class="animate-fadeup delay-3 flex flex-wrap gap-3">
+        <a href="#contact" class="btn-primary">Get Started Now</a>
+        <a href="tel:+923008488463" class="btn-outline">
+          <i class="fas fa-phone mr-2"></i>Call Us Now
+        </a>
+      </div>
+    </div>
+
+    <!-- Floating rocket icon -->
+    <div class="absolute right-1/4 top-1/2 -translate-y-1/2 animate-float hidden xl:block">
+      <div class="text-8xl opacity-20 text-white">🚀</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+      <div class="stat-item py-2">
+        <div class="stat-num">45+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-item py-2">
+        <div class="stat-num">5000+</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat-item py-2">
+        <div class="stat-num">1000+</div>
+        <div class="stat-label">Projects Done</div>
+      </div>
+      <div class="stat-item py-2">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Client Satisfaction</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-content">
+    <span class="ticker-item">🔥 <span>Digital Marketing Agency in Lahore</span></span>
+    <span class="ticker-item">⭐ <span>SEO Services Pakistan</span></span>
+    <span class="ticker-item">🎯 <span>Newspaper Advertising Agency</span></span>
+    <span class="ticker-item">🏆 <span>Top Advertising Company in Pakistan</span></span>
+    <span class="ticker-item">💡 <span>Creative Design Agency</span></span>
+    <span class="ticker-item">📱 <span>Social Media Marketing</span></span>
+    <span class="ticker-item">🔥 <span>Digital Marketing Agency in Lahore</span></span>
+    <span class="ticker-item">⭐ <span>SEO Services Pakistan</span></span>
+    <span class="ticker-item">🎯 <span>Newspaper Advertising Agency</span></span>
+    <span class="ticker-item">🏆 <span>Top Advertising Company in Pakistan</span></span>
+    <span class="ticker-item">💡 <span>Creative Design Agency</span></span>
+    <span class="ticker-item">📱 <span>Social Media Marketing</span></span>
+  </div>
+</div>
+
+<!-- ABOUT SECTION -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <!-- Image Side -->
+      <div class="relative">
+        <div class="bg-gray-100 rounded-none overflow-hidden" style="height:480px;">
+          <div class="w-full h-full flex items-center justify-center bg-gradient-to-br from-gray-800 to-gray-900 relative">
+            <div class="text-center text-white">
+              <div class="text-8xl mb-4">🏢</div>
+              <div class="font-black text-2xl font-['Montserrat']">NAVICO<span class="text-red-500">ADS</span></div>
+              <div class="text-sm text-gray-400 mt-2 uppercase tracking-widest">Creative Agency</div>
+            </div>
+            <div class="absolute bottom-0 left-0 right-0 h-1 bg-red-600"></div>
+          </div>
+        </div>
+        <div class="absolute -bottom-8 -right-8 bg-red-600 text-white p-8 hidden md:block">
+          <div class="font-black text-5xl font-['Montserrat']">45+</div>
+          <div class="text-sm uppercase tracking-widest mt-1">Years of Excellence</div>
+        </div>
+      </div>
+
+      <!-- Text Side -->
+      <div>
+        <div class="section-label">About NavicoAds</div>
+        <h2 class="section-title">Your <span>Advertising Agency</span> with a Brilliant Self-Crafted Digital Marketing Path!</h2>
+        <div class="underline-red"></div>
+        <p class="text-gray-600 leading-relaxed mb-6">
+          NavicoAds is a full-service advertising agency based in Lahore, Pakistan serving around the world with multiple ad agency services. We are a determined team fueled by creative elements and smart people.
+        </p>
+        <p class="text-gray-600 leading-relaxed mb-8">
+          We take your business from the ground, build its own identity, and turn it into an ideal brand for your customers. We believe in building a solid brand's identity with clean and well-crafted strategies. With our elevated spirit, we aim to make your brand talk to the town digitally.
+        </p>
+        <div class="grid grid-cols-2 gap-4 mb-8">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-red-600"></i>
+            </div>
+            <span class="text-sm font-semibold text-gray-700">Creative Designs</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-red-600"></i>
+            </div>
+            <span class="text-sm font-semibold text-gray-700">SEO Experts</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-red-600"></i>
+            </div>
+            <span class="text-sm font-semibold text-gray-700">Max ROI Focus</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 bg-red-100 rounded-full flex items-center justify-center">
+              <i class="fas fa-check text-red-600"></i>
+            </div>
+            <span class="text-sm font-semibold text-gray-700">Affordable Pricing</span>
+          </div>
+        </div>
+        <a href="tel:+923008488463" class="btn-primary">Get Free Consultation</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES SECTION -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <div class="section-label">What We Do</div>
+      <h2 class="section-title">Our Amazing Services as an<br><span>Advertising & Digital Marketing Agency</span></h2>
+      <div class="underline-red mx-auto"></div>
+      <p class="text-gray-500 max-w-2xl mx-auto">Your Brand needs Marketing Strengths to reach maximum audience. NavicoAds is here to give your brand an opportunity to stand out from others with best affordable advertising planning.</p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Service 1 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-globe text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">Website Development</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">We offer creative, innovative, and unique website designs. Your website is the first digital interaction with your prospects — it should be user-friendly and captivating.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-search text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">SEO Services</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">We help you get an edge over your competitors with a solid integrated SEO strategy. More traffic, more leads, more revenue, and maximum ROI.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-share-alt text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">Social Media Marketing</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">Get target oriented Social Media Marketing services to reach the related customer market by our Social Media Experts.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-newspaper text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">Newspaper Advertising</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">High-quality newspaper advertisements in Pakistan and UAE. We charge no more than the actual cost with complete customized solutions.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-paint-brush text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">Graphic Designing</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">We create striking designs for print, web, and outdoor media including logos, brochures, business cards, and complete brand identities.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fab fa-youtube text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">YouTube Marketing</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">YouTube channel setup, management, video production, video SEO, and monetization services to grow your audience and increase business sales.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 7 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fab fa-google text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">Google Ads / PPC</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">Result-oriented Google Ads and Pay-Per-Click campaigns that deliver maximum ROI and get your business in front of the right audience.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 8 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-print text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">Printing Services</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">Business cards, letterheads, brochures, banners, flex printing, and all marketing collateral that makes your brand stand out from the competition.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+
+      <!-- Service 9 -->
+      <div class="service-card">
+        <div class="service-icon">
+          <i class="fas fa-map-marker-alt text-2xl text-red-600"></i>
+        </div>
+        <h3 class="font-bold text-lg font-['Montserrat'] mb-3 text-gray-800">GMB & Local SEO</h3>
+        <p class="text-gray-500 text-sm leading-relaxed mb-4">Google My Business optimization to get your business found locally. Rank higher in local searches and Google Maps results.</p>
+        <a href="#" class="text-red-600 text-sm font-bold uppercase tracking-wide hover:underline">Learn More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFLINE / ONLINE SOLUTIONS -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <div class="section-label">Our Solutions</div>
+      <h2 class="section-title">Offline & Online <span>Advertising Solutions</span></h2>
+      <div class="underline-red mx-auto"></div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <!-- Offline -->
+      <div>
+        <h3 class="font-black text-xl font-['Montserrat'] mb-6 flex items-center gap-3">
+          <span class="bg-red-600 text-white px-3 py-1 text-sm">OFFLINE</span> Advertising Solutions
+        </h3>
+        <div class="space-y-4">
+          <div class="newspaper-card">
+            <h4 class="font-bold text-gray-800 mb-2">📰 Newspaper Advertising</h4>
+            <p class="text-sm text-gray-500">Daily Jang | Nawa-i-Waqt | Express | Dunya | Khabrain | Dawn | The News Int'l | Business Recorder | Kawish | Aaj</p>
+            <a href="#" class="text-red-600 text-xs font-bold mt-2 inline-block hover:underline">Visit Page →</a>
+          </div>
+          <div class="newspaper-card">
+            <h4 class="font-bold text-gray-800 mb-2">🪧 Outdoor Advertising</h4>
+            <p class="text-sm text-gray-500">Flex Printing | Flex Boards | 3D Acrylic Signs | Shop Fascia | Vehicle Branding | Streamers | Umbrellas | Metal Signs</p>
+            <a href="#" class="text-red-600 text-xs font-bold mt-2 inline-block hover:underline">Visit Page →</a>
+          </div>
+          <div class="newspaper-card">
+            <h4 class="font-bold text-gray-800 mb-2">🖨️ Graphic Design & Offset Printing</h4>
+            <p class="text-sm text-gray-500">Logo | Business Cards | Letterheads | Envelopes | Brochures | Calendars | Company Profiles | Catalogs</p>
+            <a href="#" class="text-red-600 text-xs font-bold mt-2 inline-block hover:underline">Visit Page →</a>
+          </div>
+          <div class="newspaper-card">
+            <h4 class="font-bold text-gray-800 mb-2">🎁 Giveaway Advertising</h4>
+            <p class="text-sm text-gray-500">Umbrellas | Key Chains | Wall Clocks | P-Caps | T-Shirts | Mugs | Shields | Wood Plaques</p>
+            <a href="#" class="text-red-600 text-xs font-bold mt-2 inline-block hover:underline">Visit Page →</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Online -->
+      <div>
+        <h3 class="font-black text-xl font-['Montserrat'] mb-6 flex items-center gap-3">
+          <span class="bg-gray-900 text-white px-3 py-1 text-sm">ONLINE</span> Advertising Solutions
+        </h3>
+        <div class="bg-gray-900 p-8 text-white h-full">
+          <div class="grid grid-cols-2 gap-3 mb-8">
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Website Development</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Domain & Hosting</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>SEO Services</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Google Analytics</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Facebook Ads</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Content Marketing</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Email Marketing</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>YouTube Marketing</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Social Media Mgmt</span>
+            </div>
+            <div class="flex items-center gap-2 text-sm">
+              <i class="fas fa-check-circle text-red-500"></i>
+              <span>Google Ads / PPC</span>
+            </div>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">With 40 years of experience, we are media professionals, digital marketers, and graphic designers with a firm grip on technical knowledge and a sense of motivation.</p>
+          <a href="tel:+923008488463" class="btn-primary mt-6 inline-block">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS SECTION -->
+<section class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-16">
+      <div class="section-label">Our Process</div>
+      <h2 class="section-title">How We Get Your Business to the <span>Next Level</span></h2>
+      <div class="underline-red mx-auto"></div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
+      <div class="process-step">
+        <div class="process-num">01</div>
+        <h3 class="font-bold text-xl font-['Montserrat'] mb-3 text-gray-800">Plan</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">We start by planning a strategy. Research, gather and drive the relevant data to plan the best approach for your business goals.</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">02</div>
+        <h3 class="font-bold text-xl font-['Montserrat'] mb-3 text-gray-800">Create</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">Whatever comes to your mind, let us know or give us a try to create designs and campaigns as per your imaginations!</p>
+      </div>
+      <div class="process-step">
+        <div class="process-num">03</div>
+        <h3 class="font-bold text-xl font-['Montserrat'] mb-3 text-gray-800">Engage</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">We believe in delivering highly engaging yet effective advertisement strategies and designs that resonate with your target audience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div>
+        <div class="section-label">Why NavicoAds</div>
+        <h2 class="section-title">Why Choose <span>NavicoAds</span> as Your Advertising Agency?</h2>
+        <div class="underline-red"></div>
+
+        <div class="space-y-4 mt-6">
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-palette"></i></div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Creative Design Relationships</h4>
+              <p class="text-sm text-gray-500">We design-friendly relationships along with creative graphics that make your brand memorable.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-lightbulb"></i></div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Responsive to Your Ideas</h4>
+              <p class="text-sm text-gray-500">We try to do the best to be responsive to your imaginative ideas and bring them to life.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-users"></i></div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Clients Are Our Assets</h4>
+              <p class="text-sm text-gray-500">Our clients are our assets. We do our best to be there for them in every manner possible.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-tag"></i></div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Affordable Pricing Strategy</h4>
+              <p class="text-sm text-gray-500">The affordable pricing strategy with excellent services is one of the other perks we offer.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Maximum ROI Focus</h4>
+              <p class="text-sm text-gray-500">We value your business and always come up with solutions that get you the maximum ROI.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative">
+        <div class="bg-gray-100 p-8">
+          <div class="bg-red-600 text-white p-8 mb-6">
+            <h3 class="font-black text-2xl font-['Montserrat'] mb-2">Get Your</h3>
+            <h2 class="font-black text-3xl font-['Montserrat']">Free Brand Audit</h2>
+            <p class="mt-3 text-red-100 text-sm">Please ask for a Free Digital Marketing Audit to find new online opportunities.</p>
+          </div>
+          <div class="space-y-3">
+            <input type="text" placeholder="Your Name" class="form-input">
+            <input type="tel" placeholder="Phone Number" class="form-input">
+            <input type="url" placeholder="Your Website URL" class="form-input">
+            <textarea rows="3" placeholder="Your Message" class="form-input resize-none"></textarea>
+            <button class="btn-primary w-full text-center py-4">Send Request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEO PORTFOLIO -->
+<section class="py-20 bg-gray-900">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <div class="section-label" style="color:#f5a623;">SEO Portfolio</div>
+      <h2 class="section-title text-white">SEO Success <span style="color:var(--primary);">Across Sectors</span></h2>
+      <div class="underline-red mx-auto"></div>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">🕌</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Hajj & Umrah Services</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">🏛️</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Welfare & Trust Institute</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">💊</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Pharmacy Project</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">🎓</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Education</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">🏥</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Surgical</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">🐛</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Pest Control</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">💱</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Currency Exchange</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">👂</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Hearing Clinic</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">🧱</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Bricks</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">🎨</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Paint</h4>
+      </div>
+      <div class="bg-gray-800 p-6 text-center hover:bg-red-600 transition-all duration-300 cursor-pointer group">
+        <div class="text-4xl mb-3">☀️</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">Solar</h4>
+      </div>
+      <div class="bg-red-600 p-6 text-center cursor-pointer">
+        <div class="text-4xl mb-3">🚀</div>
+        <h4 class="font-bold text-white text-sm font-['Montserrat']">View All Projects</h4>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DESIGNING SERVICES TABS -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <div class="section-label">Design Portfolio</div>
+      <h2 class="section-title">We Offer <span>Outstanding Designing Services</span></h2>
+      <div class="underline-red mx-auto"></div>
+    </div>
+
+    <!-- Tab Buttons -->
+    <div class="flex flex-wrap gap-2 justify-center mb-10">
+      <button class="tab-btn active" onclick="showTab('logo', this)">Best Logo Designing</button>
+      <button class="tab-btn" onclick="showTab('flex', this)">Flex Printing</button>
+      <button class="tab-btn" onclick="showTab('signboard', this)">Sign Board</button>
+      <button class="tab-btn" onclick="showTab('umbrella', this)">Corporate Umbrellas</button>
+      <button class="tab-btn" onclick="showTab('profile', this)">Company Profile</button>
+    </div>
+
+    <!-- Tab Panels -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+      <div id="tab-logo" class="tab-panel">
+        <div class="bg-gray-100 h-72 flex items-center justify-center">
+          <div class="text-center">
+            <div class="text-8xl mb-4">🎨</div>
+            <p class="text-gray-500 text-sm">Logo Design Showcase</p>
+          </div>
+        </div>
+      </div>
+      <div id="tab-flex" class="tab-panel hidden">
+        <div class="bg-gray-100 h-72 flex items-center justify-center">
+          <div class="text-center">
+            <div class="text-8xl mb-4">🖼️</div>
+            <p class="text-gray-500 text-sm">Flex Printing Showcase</p>
+          </div>
+        </div>
+      </div>
+      <div id="tab-signboard" class="tab-panel hidden">
+        <div class="bg-gray-100 h-72 flex items-center justify-center">
+          <div class="text-center">
+            <div class="text-8xl mb-4">🪧</div>
+            <p class="text-gray-500 text-sm">Sign Board Showcase</p>
+          </div>
+        </div>
+      </div>
+      <div id="tab-umbrella" class="tab-panel hidden">
+        <div class="bg-gray-100 h-72 flex items-center justify-center">
+          <div class="text-center">
+            <div class="text-8xl mb-4">☂️</div>
+            <p class="text-gray-500 text-sm">Corporate Umbrella Showcase</p>
+          </div>
+        </div>
+      </div>
+      <div id="tab-profile" class="tab-panel hidden">
+        <div class="bg-gray-100 h-72 flex items-center justify-center">
+          <div class="text-center">
+            <div class="text-8xl mb-4">📁</div>
+            <p class="text-gray-500 text-sm">Company Profile Showcase</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="tab-logo-content">
+        <h3 class="font-black text-2xl font-['Montserrat'] mb-4 text-gray-800">Best Logo Designing Agency in Lahore Pakistan</h3>
+        <p class="text-gray-500 leading-relaxed mb-6">We have creative designers in our team to create your brand identity with awesome color combinations. With hundreds of creative logo and stationery designs, we are the leading creative agency in Pakistan.</p>
+        <a href="#contact" class="btn-primary">Contact Now</a>
+      </div>
+      <div id="tab-flex-content" class="hidden">
+        <h3 class="font-black text-2xl font-['Montserrat'] mb-4 text-gray-800">Flex Printing in Lahore</h3>
+        <p class="text-gray-500 leading-relaxed mb-6">NavicoAds has a professional team of signboard makers for all sorts of advertising signboards. We offer best flex printing in Lahore with affordable flex printing cost.</p>
+        <a href="#contact" class="btn-primary">Order Now</a>
+      </div>
+      <div id="tab-signboard-content" class="hidden">
+        <h3 class="font-black text-2xl font-['Montserrat'] mb-4 text-gray-800">Sign Board Designing & Installation</h3>
+        <p class="text-gray-500 leading-relaxed mb-6">As a leading signboard designing & installation company in Lahore, Pakistan. We provide all kinds of indoor and outdoor signage solutions including LED sign boards, 3D signboards, steel letters, and flex boards.</p>
+        <a href="#contact" class="btn-primary">Book Your Board</a>
+      </div>
+      <div id="tab-umbrella-content" class="hidden">
+        <h3 class="font-black text-2xl font-['Montserrat'] mb-4 text-gray-800">Corporate Umbrellas</h3>
+        <p class="text-gray-500 leading-relaxed mb-6">Buckle up your company logo for a noble cause. Our corporate umbrella will give a boost to your reach to the masses with your logo printing in best quality parachute and jeans' fabric.</p>
+        <a href="#contact" class="btn-primary">Get Yours Now</a>
+      </div>
+      <div id="tab-profile-content" class="hidden">
+        <h3 class="font-black text-2xl font-['Montserrat'] mb-4 text-gray-800">Company Profile Template</h3>
+        <p class="text-gray-500 leading-relaxed mb-6">NavicoAds offers creative company profile design for your company to be printed in glossy art paper or art card. We have printed thousands of tri-fold brochures, company profiles, product catalogues and flyers.</p>
+        <a href="#contact" class="btn-primary">Design Yours Today</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSPAPER PARTNERS -->
+<section class="py-16 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-10">
+      <div class="section-label">Our Partners</div>
+      <h2 class="section-title">Partner <span>Newspaper Brands</span></h2>
+      <div class="underline-red mx-auto"></div>
+    </div>
+    <div class="overflow-hidden">
+      <div class="clients-track whitespace-nowrap">
+        <div class="client-logo">Daily Jang</div>
+        <div class="client-logo">Daily Dawn</div>
+        <div class="client-logo">The News Int'l</div>
+        <div class="client-logo">Nawa-i-Waqt</div>
+        <div class="client-logo">Daily Express</div>
+        <div class="client-logo">Daily Dunya</div>
+        <div class="client-logo">Business Recorder</div>
+        <div class="client-logo">Daily Khabrain</div>
+        <div class="client-logo">Daily Kawish</div>
+        <div class="client-logo">Daily Awaz</div>
+        <div class="client-logo">Daily Aaj</div>
+        <div class="client-logo">Khaleej Times</div>
+        <!-- Repeat -->
+        <div class="client-logo">Daily Jang</div>
+        <div class="client-logo">Daily Dawn</div>
+        <div class="client-logo">The News Int'l</div>
+        <div class="client-logo">Nawa-i-Waqt</div>
+        <div class="client-logo">Daily Express</div>
+        <div class="client-logo">Daily Dunya</div>
+        <div class="client-logo">Business Recorder</div>
+        <div class="client-logo">Daily Khabrain</div>
+        <div class="client-logo">Daily Kawish</div>
+        <div class="client-logo">Daily Awaz</div>
+        <div class="client-logo">Daily Aaj</div>
+        <div class="client-logo">Khaleej Times</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section py-20">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <div class="section-label" style="color:rgba(255,255,255,0.7);">Ready to Grow?</div>
+    <h2 class="font-black text-3xl md:text-4xl font-['Montserrat'] text-white mb-6">
+      Get Digital Marketing Agency Services<br>in Lahore, Pakistan!
+    </h2>
+    <p class="text-red-100 max-w-xl mx-auto mb-8">Ask for a Free Digital Marketing Audit of your business to find out new online opportunities and get higher volume of sales through targeted online advertising.</p>
+    <div class="flex flex-wrap gap-4 justify-center">
+      <a href="tel:+923008488463" class="bg-white text-red-600 font-black font-['Montserrat'] uppercase tracking-wide px-10 py-4 hover:bg-gray-100 transition">
+        <i class="fas fa-phone mr-2"></i>Call Now
+      </a>
+      <a href="#contact" class="border-2 border-white text-white font-black font-['Montserrat'] uppercase tracking-wide px-10 py-4 hover:bg-white hover:text-red-600 transition">
+        Get Free Audit
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <div class="section-label">Client Reviews</div>
+      <h2 class="section-title">What Our <span>Happy Clients</span> Say</h2>
+      <div class="underline-red mx-auto"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="testimonial-card">
+        <div class="flex gap-1 mb-4">
+          <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+          <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+          <i class="fas fa-star text-yellow-400"></i>
+        </div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-6">"NavicoAds transformed our digital presence completely. Their SEO services helped us rank on the first page of Google within 3 months. Highly recommended!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center text-white font-bold">A</div>
+          <div>
+            <div class="font-bold text-sm text-gray-800">Ahmad Raza</div>
+            <div class="text-xs text-gray-500">Business Owner, Lahore</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="flex gap-1 mb-4">
+          <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+          <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+          <i class="fas fa-star text-yellow-400"></i>
+        </div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-6">"The newspaper advertising service is excellent. They handled everything from design to booking. Our ad response rate increased significantly!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-white font-bold">S</div>
+          <div>
+            <div class="font-bold text-sm text-gray-800">Sana Khan</div>
+            <div class="text-xs text-gray-500">Marketing Manager, Karachi</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="flex gap-1 mb-4">
+          <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+          <i class="fas fa-star text-yellow-400"></i><i class="fas fa-star text-yellow-400"></i>
+          <i class="fas fa-star text-yellow-400"></i>
+        </div>
+        <p class="text-gray-600 text-sm leading-relaxed mb-6">"Outstanding creative designs! Our company profile and brochures look absolutely professional. NavicoAds is our go-to agency for all design needs."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center text-white font-bold">M</div>
+          <div>
+            <div class="font-bold text-sm text-gray-800">Malik Usman</div>
+            <div class="text-xs text-gray-500">CEO, Faisalabad</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+      <!-- Info -->
+      <div>
+        <div class="section-label">Get In Touch</div>
+        <h2 class="section-title">Hire the Professional <span>Advertising Company</span> in Pakistan</h2>
+        <div class="underline-red"></div>
+        <p class="text-gray-500 leading-relaxed mb-8">NavicoAds strongly believes to get the business of our clients on higher ranks of sales. Your targets are our digital marketing team's ambitions.</p>
+
+        <div class="space-y-5">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-red-600 flex items-center justify-center text-white flex-shrink-0">
+              <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Office Address</h4>
+              <p class="text-gray-500 text-sm">Suit # 40, Fazal Building Cooper Road, Lahore, Pakistan.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-red-600 flex items-center justify-center text-white flex-shrink-0">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Contact Numbers</h4>
+              <p class="text-gray-500 text-sm">+92 300 8488 463</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-red-600 flex items-center justify-center text-white flex-shrink-0">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-gray-800 mb-1">Email Address</h4>
+              <p class="text-gray-500 text-sm">info@navicoads.com</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex gap-3 mt-8">
+          <a href="#" class="w-10 h-10 bg-blue-600 flex items-center justify-center text-white hover:opacity-80 transition"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="w-10 h-10 bg-pink-500 flex items-center justify-center text-white hover:opacity-80 transition"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="w-10 h-10 bg-red-600 flex items-center justify-center text-white hover:opacity-80 transition"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="w-10 h-10 bg-blue-700 flex items-center justify-center text-white hover:opacity-80 transition"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div>
+        <div class="bg-white p-8 shadow-lg">
+          <h3 class="font-black text-xl font-['Montserrat'] mb-6 text-gray-800">Send Us a Message</h3>
+          <div class="space-y-4">
+            <div class="grid grid-cols-2 gap-4">
+              <input type="text" placeholder="Your Name" class="form-input">
+              <input type="tel" placeholder="Phone Number" class="form-input">
+            </div>
+            <input type="email" placeholder="Email Address" class="form-input">
+            <input type="url" placeholder="Your Website URL" class="form-input">
+            <textarea rows="5" placeholder="Your Message" class="form-input resize-none"></textarea>
+            <button class="btn-primary w-full py-4 text-center text-base">
+              <i class="fas fa-paper-plane mr-2"></i>Send Message
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="max-w-7xl mx-auto px-6 py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+      <!-- Brand -->
+      <div class="lg:col-span-2">
+        <div class="flex items-center mb-5">
+          <div class="bg-red-600 text-white font-black text-xl px-3 py-1 font-['Montserrat']">NAVICO</div>
+          <div class="bg-white text-gray-900 font-black text-xl px-3 py-1 font-['Montserrat']">ADS</div>
+        </div>
+        <p class="text-gray-500 text-sm leading-relaxed mb-5">We are a dedicated team of digital marketing and advertising professionals with high ambitions for customer service. At NAVICO, we bring your brand to life.</p>
+        <div class="space-y-2 text-sm text-gray-500">
+          <div><i class="fas fa-map-marker-alt text-red-600 mr-2"></i>Suit # 40, Fazal Building Cooper Road, Lahore, Pakistan</div>
+          <div><i class="fas fa-phone text-red-600 mr-2"></i>+92 300 8488 463</div>
+          <div><i class="fas fa-envelope text-red-600 mr-2"></i>info@navicoads.com</div>
+        </div>
+      </div>
+
+      <!-- Online Services -->
+      <div>
+        <div class="footer-title">Online Services</div>
+        <a href="#" class="footer-link">SEO Services in Pakistan</a>
+        <a href="#" class="footer-link">Content Writing Services</a>
+        <a href="#" class="footer-link">SEO Services in Lahore</a>
+        <a href="#" class="footer-link">Social Media Marketing</a>
+        <a href="#" class="footer-link">YouTube Marketing</a>
+        <a href="#" class="footer-link">Video Production</a>
+        <a href="#" class="footer-link">PPC Google Ads</a>
+        <a href="#" class="footer-link">Graphic Designing</a>
+      </div>
+
+      <!-- Offline Services -->
+      <div>
+        <div class="footer-title">Offline Services</div>
+        <a href="#" class="footer-link">Logo Design Agency</a>
+        <a href="#" class="footer-link">Company Profile</a>
+        <a href="#" class="footer-link">Key Chains</a>
+        <a href="#" class="footer-link">Corporate Umbrellas</a>
+        <a href="#" class="footer-link">3D Acrylic Signs</a>
+        <a href="#" class="footer-link">T-Shirt Printing</a>
+        <a href="#" class="footer-link">Digital Printing</a>
+        <a href="#" class="footer-link">Wedding Cards</a>
+      </div>
+
+      <!-- Newspaper Ads -->
+      <div>
+        <div class="footer-title">Newspaper Ads</div>
+        <a href="#" class="footer-link">Jang Classified Sunday</a>
+        <a href="#" class="footer-link">Daily Dawn Classified</a>
+        <a href="#" class="footer-link">Advertise in UAE</a>
+        <a href="#" class="footer-link">Business Recorder</a>
+        <a href="#" class="footer-link">Nawa-i-Waqt Ads</a>
+        <a href="#" class="footer-link">Daily Express</a>
+        <div class="footer-title mt-6">We Accept</div>
+        <div class="flex gap-2 flex-wrap mt-2">
+          <span class="bg-blue-600 text-white text-xs px-2 py-1 font-bold">VISA</span>
+          <span class="bg-red-600 text-white text-xs px-2 py-1 font-bold">MC</span>
+          <span class="bg-blue-800 text-white text-xs px-2 py-1 font-bold">PAYPAL</span>
+          <span class="bg-green-600 text-white text-xs px-2 py-1 font-bold">EASYPAISA</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="border-t border-gray-800 py-6">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+      <p class="text-gray-600 text-sm">Copyright © 2026, NavicoAds. All Rights Reserved.</p>
+      <div class="flex gap-4">
+        <a href="#" class="text-gray-600 text-sm hover:text-red-500 transition">Privacy Policy</a>
+        <a href="#" class="text-gray-600 text-sm hover:text-red-500 transition">Terms of Service</a>
+        <a href="#" class="text-gray-600 text-sm hover:text-red-500 transition">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING CALL BUTTON -->
+<a href="tel:+923008488463" class="fixed bottom-6 right-6 z-50 bg-red-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-red-700 transition" style="animation: pulse-ring 2s infinite;">
+  <i class="fas fa-phone text-xl"></i>
+</a>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/923008488463" target="_blank" class="fixed bottom-6 left-6 z-50 bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-green-600 transition">
+  <i class="fab fa-whatsapp text-2xl"></i>
+</a>
+
+<script>
+  // Tab functionality
+  const tabMap = {
+    logo: ['tab-logo', 'tab-logo-content'],
+    flex: ['tab-flex', 'tab-flex-content'],
+    signboard: ['tab-signboard', 'tab-signboard-content'],
+    umbrella: ['tab-umbrella', 'tab-umbrella-content'],
+    profile: ['tab-profile', 'tab-profile-content'],
+  };
+
+  function showTab(name, btn) {
+    // Hide all panels
+    Object.values(tabMap).flat().forEach(id => {
+      document.getElementById(id)?.classList.add('hidden');
+    });
+    // Deactivate all buttons
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    // Show selected
+    tabMap[name].forEach(id => document.getElementById(id)?.classList.remove('hidden'));
+    btn.classList.add('active');
+  }
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function (e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        document.getElementById('mobileMenu')?.classList.add('hidden');
+      }
+    });
+  });
+
+  // Navbar scroll effect
+  window.addEventListener('scroll', () => {
+    const nav = document.querySelector('.navbar');
+    if (window.scrollY > 50) {
+      nav.style.boxShadow = '0 4px 20px rgba(0,0,0,0.15)';
+    } else {
+      nav.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+    }
+  });
+
+  // Animate on scroll (simple)
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .process-step, .why-card, .testimonial-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
